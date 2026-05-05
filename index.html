@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="main-title">Welcome</h1>
+
+    <p class="description">This is paragraph one.</p>
+    <p class="description">This is paragraph two.</p>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+
+    <img id="myImage" src="download.jpg" alt="Image" width="500" height="500">
+
+    <button id="btn">Click Me</button>
+    <button  onclick="myFunction()">Click Me 2</button>
+    <script>
+        const title = document.getElementById('main-title');
+        title.style.color ="blue";
+
+        const paragraphs = document.getElementsByClassName('description');
+
+        paragraphs[0].style.color ="red";
+        paragraphs[1].style.color ="green";
+
+        const div = document.getElementsByTagName('div');
+
+        div[0].style.background = "yellow";
+        div[1].style.background = "orange";
+
+         const image = document.getElementById("myImage");
+
+        image.src = "/download.jpg";
+
+        const button = document.getElementById("btn");
+
+        button.addEventListener("click",() => {
+            alert("Button was clicked!");
+    
+        });
+
+        myFunction = () => {
+            alert("Button 2 was clicked!");
+        }
+
+    </script>
+
+</body>
+</html>
